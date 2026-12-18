@@ -46,7 +46,8 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: '26.15.1'
+          node-version: '26'
+          check-latest: true
           cache: 'npm'
           cache-dependency-path: |
             demo_src/package-lock.json
